@@ -1,5 +1,6 @@
 package com.caloriemapper
 
+import androidx.compose.ui.unit.dp
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
